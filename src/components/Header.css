@@ -1,0 +1,17 @@
+.header{
+position:sticky; top:0; z-index:40;
+backdrop-filter: blur(6px);
+background: linear-gradient(to right, rgba(255,255,255,0.9), rgba(255,255,255,0.85));
+border-bottom: 1px solid rgba(16,24,40,0.04);
+display:flex; align-items:center; justify-content:space-between;
+padding:12px 28px; box-shadow:0 1px 10px rgba(16,24,40,0.03);
+}
+.header .left{ display:flex; align-items:center; gap:14px; }
+.logo{ display:flex; align-items:center; gap:12px; }
+.logo img{ height:44px; }
+.logo div{ line-height:1; }
+.nav{ display:flex; gap:18px; align-items:center; }
+.nav a{ color:var(--muted); text-decoration:none; font-weight:600; transition:all .18s ease; }
+.nav a:hover{ color:var(--blue); transform:translateY(-2px); }
+.join-btn{ background:var(--blue); color:white; border-radius:22px; padding:8px 16px; border:none; cursor:pointer; font-weight:700; }
+.join-btn:hover{ background:var(--deep); transform:translateY(-3px); }

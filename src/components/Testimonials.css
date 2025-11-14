@@ -1,0 +1,7 @@
+.testimonials{ background: linear-gradient(180deg, rgba(37,99,235,0.02), rgba(255,122,89,0.02)); padding:56px 6vw; }
+.test-grid{ display:grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap:20px; max-width:1100px; margin:0 auto; }
+.card{ background:var(--card); padding:16px; border-radius:14px; box-shadow:0 12px 30px rgba(16,24,40,0.06); display:flex; gap:12px; align-items:center; transition:transform .28s ease, box-shadow .28s ease; }
+.card:hover{ transform:translateY(-8px); box-shadow:0 20px 40px rgba(16,24,40,0.1); }
+.card img{ width:88px; height:88px; object-fit:cover; border-radius:12px; }
+.card .txt h4{ margin:0 0 6px; }
+.card .txt p{ margin:0; color:var(--muted); font-size:0.94rem; }

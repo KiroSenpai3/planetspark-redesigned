@@ -1,0 +1,4 @@
+.footer{ padding:22px 6vw; background:#0f172a; color:#d1d5db; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+.footer .small{ opacity:0.9; }
+.footer .links{ display:flex; gap:12px; }
+.footer a{ color:#e6eefc; text-decoration:none; }
